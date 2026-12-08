@@ -2,6 +2,7 @@
 
 Kathi Péter
 
+Élő játék https://kathipeter.github.io/nevenincs_kiraly_foldosztasa/
 
 ## Leírás
 
